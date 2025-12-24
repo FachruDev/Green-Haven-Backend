@@ -1,0 +1,9 @@
+.env
+.env*
+requirements.txt
+__pycache__/
+*.pyc
+db.sqlite3
+.vscode/
+staticfiles/
+media/
